@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VR_01_Booking_Requires_Unit_And_Date</fullName>
+    <active>true</active>
+    <description>VR-01: Opportunity in Stage Booking, Agreement Signed, or Closed Won requires both a Unit and a Booking Date (bypassed with Bypass_Validation custom permission).</description>
+    <errorConditionFormula>NOT($Permission.Bypass_Validation) &amp;&amp;
+CASE(StageName,
+    &apos;Booking&apos;, 1,
+    &apos;Agreement Signed&apos;, 1,
+    &apos;Closed Won&apos;, 1,
+    0
+) = 1 &amp;&amp;
+(ISBLANK(Unit__c) || ISBLANK(Booking_Date__c))</errorConditionFormula>
+    <errorDisplayField>Booking_Date__c</errorDisplayField>
+    <errorMessage>VR-01: Both Unit and Booking Date are required from the Booking stage onwards.</errorMessage>
+</ValidationRule>

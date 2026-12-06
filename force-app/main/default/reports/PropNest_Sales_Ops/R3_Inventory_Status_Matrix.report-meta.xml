@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>Project__c.Units__r$Unit_Code__c</field>
+    </columns>
+    <columns>
+        <field>Project__c.Units__r$Tower__c</field>
+    </columns>
+    <columns>
+        <field>Project__c.Units__r$Floor__c</field>
+    </columns>
+    <columns>
+        <field>Project__c.Units__r$Configuration__c</field>
+    </columns>
+    <columns>
+        <field>Project__c.Units__r$List_Price__c</field>
+    </columns>
+    <description>R3: Matrix report of Project by Unit Status counting inventory units.</description>
+    <format>Matrix</format>
+    <groupingsAcross>
+        <dateGranularity>Day</dateGranularity>
+        <field>Project__c.Units__r$Status__c</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsAcross>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>Project__c$Name</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>R3 Inventory Status Matrix</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>Projects_with_Units__c</reportType>
+    <scope>organization</scope>
+    <showDetails>false</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>Project__c$CreatedDate</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>

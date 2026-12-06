@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Opportunity_Trigger_Enabled__c</fullName>
+    <defaultValue>true</defaultValue>
+    <inlineHelpText>Uncheck to bypass OpportunityTrigger double-booking and pricing engine execution during bulk data loads.</inlineHelpText>
+    <label>Opportunity Trigger Enabled</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

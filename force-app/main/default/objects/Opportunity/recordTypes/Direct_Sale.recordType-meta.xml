@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Direct_Sale</fullName>
+    <active>true</active>
+    <businessProcess>Direct_Sale_Process</businessProcess>
+    <description>Direct buyer apartment deal without a channel partner.</description>
+    <label>Direct Sale</label>
+</RecordType>

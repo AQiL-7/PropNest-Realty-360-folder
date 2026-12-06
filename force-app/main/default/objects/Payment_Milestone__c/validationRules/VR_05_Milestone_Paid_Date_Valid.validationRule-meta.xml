@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VR_05_Milestone_Paid_Date_Valid</fullName>
+    <active>true</active>
+    <description>VR-05: Paid Date is required when Status = Paid and cannot be earlier than the Opportunity&apos;s Booking Date.</description>
+    <errorConditionFormula>NOT($Permission.Bypass_Validation) &amp;&amp;
+ISPICKVAL(Status__c, &apos;Paid&apos;) &amp;&amp;
+(
+    ISBLANK(Paid_Date__c) ||
+    (NOT(ISBLANK(Opportunity__r.Booking_Date__c)) &amp;&amp; Paid_Date__c &lt; Opportunity__r.Booking_Date__c)
+)</errorConditionFormula>
+    <errorDisplayField>Paid_Date__c</errorDisplayField>
+    <errorMessage>VR-05: Paid Date is required when Status is Paid and cannot be earlier than the Opportunity Booking Date.</errorMessage>
+</ValidationRule>

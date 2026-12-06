@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Units_Shown_Count__c</fullName>
+    <inlineHelpText>Total number of units shown during this site visit.</inlineHelpText>
+    <label>Units Shown Count</label>
+    <summaryForeignKey>Units_Shown__c.Site_Visit__c</summaryForeignKey>
+    <summaryOperation>count</summaryOperation>
+    <trackTrending>false</trackTrending>
+    <type>Summary</type>
+</CustomField>

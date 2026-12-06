@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Total_Paid__c</fullName>
+    <inlineHelpText>Sum of all Paid Payment Milestone amounts in INR on this Opportunity.</inlineHelpText>
+    <label>Total Paid</label>
+    <summarizedField>Payment_Milestone__c.Amount__c</summarizedField>
+    <summaryFilterItems>
+        <field>Payment_Milestone__c.Status__c</field>
+        <operation>equals</operation>
+        <value>Paid</value>
+    </summaryFilterItems>
+    <summaryForeignKey>Payment_Milestone__c.Opportunity__c</summaryForeignKey>
+    <summaryOperation>sum</summaryOperation>
+    <trackTrending>false</trackTrending>
+    <type>Summary</type>
+</CustomField>

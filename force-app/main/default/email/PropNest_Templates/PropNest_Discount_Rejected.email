@@ -1,0 +1,8 @@
+Hello {!Opportunity.OwnerFullName},
+
+Your discount approval request for Opportunity "{!Opportunity.Name}" has been rejected.
+
+Per PropNest pricing policy, Discount % has been reset to 0%. Please review the deal terms and resubmit if needed.
+
+Regards,
+PropNest Realty 360 Approvals

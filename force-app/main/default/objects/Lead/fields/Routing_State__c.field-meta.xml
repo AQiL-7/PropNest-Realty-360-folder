@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Routing_State__c</fullName>
+    <externalId>false</externalId>
+    <inlineHelpText>State copied from the Preferred Project before save for lead assignment rules.</inlineHelpText>
+    <label>Routing State</label>
+    <length>50</length>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Role xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseAccessLevel>Edit</caseAccessLevel>
+    <contactAccessLevel>Edit</contactAccessLevel>
+    <description>Handles buyer leads and opportunities in Karnataka.</description>
+    <mayForecastManagerShare>false</mayForecastManagerShare>
+    <name>Karnataka Sales Executive</name>
+    <opportunityAccessLevel>Edit</opportunityAccessLevel>
+    <parentRole>Karnataka_Sales_Manager</parentRole>
+</Role>

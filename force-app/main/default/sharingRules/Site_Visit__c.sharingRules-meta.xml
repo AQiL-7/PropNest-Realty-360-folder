@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SharingRules xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sharingOwnerRules>
+        <fullName>Karnataka_Site_Visits_To_Manager</fullName>
+        <accessLevel>Edit</accessLevel>
+        <description>Shares Site Visits owned by Karnataka Site Visit Coordinators Read/Write with Karnataka Sales Manager.</description>
+        <label>Karnataka Site Visits to Manager</label>
+        <sharedTo>
+            <role>Karnataka_Sales_Manager</role>
+        </sharedTo>
+        <sharedFrom>
+            <role>Karnataka_Site_Visit_Coordinator</role>
+        </sharedFrom>
+    </sharingOwnerRules>
+</SharingRules>

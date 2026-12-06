@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Unit__c</fullName>
+    <inlineHelpText>Apartment unit shown to the buyer during the site visit.</inlineHelpText>
+    <label>Unit</label>
+    <referenceTo>Unit__c</referenceTo>
+    <relationshipLabel>Units Shown</relationshipLabel>
+    <relationshipName>Units_Shown</relationshipName>
+    <relationshipOrder>1</relationshipOrder>
+    <reparentableMasterDetail>false</reparentableMasterDetail>
+    <trackTrending>false</trackTrending>
+    <type>MasterDetail</type>
+    <writeRequiresMasterRead>false</writeRequiresMasterRead>
+</CustomField>

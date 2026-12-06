@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VR_04_Lead_Mobile_By_Country</fullName>
+    <active>true</active>
+    <description>VR-04: Lead Mobile must match Country of Residence (India: 10 digits starting 6-9; US: 10 digits; UAE: 9 digits starting 5).</description>
+    <errorConditionFormula>NOT($Permission.Bypass_Validation) &amp;&amp;
+NOT(ISBLANK(MobilePhone)) &amp;&amp;
+(
+    (ISPICKVAL(Country_of_Residence__c, &apos;India&apos;) &amp;&amp; NOT(REGEX(MobilePhone, &quot;^[6-9][0-9]{9}$&quot;))) ||
+    (ISPICKVAL(Country_of_Residence__c, &apos;United States&apos;) &amp;&amp; NOT(REGEX(MobilePhone, &quot;^[0-9]{10}$&quot;))) ||
+    (ISPICKVAL(Country_of_Residence__c, &apos;United Arab Emirates&apos;) &amp;&amp; NOT(REGEX(MobilePhone, &quot;^5[0-9]{8}$&quot;)))
+)</errorConditionFormula>
+    <errorDisplayField>MobilePhone</errorDisplayField>
+    <errorMessage>VR-04: Mobile must be 10 digits starting with 6-9 (India), 10 digits (US), or 9 digits starting with 5 (UAE).</errorMessage>
+</ValidationRule>

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <buckets>
+        <bucketType>number</bucketType>
+        <developerName>BucketField_Ageing</developerName>
+        <masterLabel>Ageing Bucket</masterLabel>
+        <nullTreatment>z</nullTreatment>
+        <sourceColumnName>Opportunity.Payment_Milestones__r$Days_Overdue__c</sourceColumnName>
+        <useOther>false</useOther>
+        <values>
+            <sourceValues>
+                <to>30</to>
+            </sourceValues>
+            <value>0-30 Days</value>
+        </values>
+        <values>
+            <sourceValues>
+                <from>30</from>
+                <to>60</to>
+            </sourceValues>
+            <value>31-60 Days</value>
+        </values>
+        <values>
+            <sourceValues>
+                <from>60</from>
+                <to>90</to>
+            </sourceValues>
+            <value>61-90 Days</value>
+        </values>
+        <values>
+            <sourceValues>
+                <from>90</from>
+            </sourceValues>
+            <value>Over 90 Days</value>
+        </values>
+    </buckets>
+    <columns>
+        <field>Opportunity$Name</field>
+    </columns>
+    <columns>
+        <field>Opportunity$Project__c</field>
+    </columns>
+    <columns>
+        <field>Opportunity.Payment_Milestones__r$Name</field>
+    </columns>
+    <columns>
+        <field>Opportunity.Payment_Milestones__r$Milestone__c</field>
+    </columns>
+    <columns>
+        <field>Opportunity.Payment_Milestones__r$Due_Date__c</field>
+    </columns>
+    <columns>
+        <field>Opportunity.Payment_Milestones__r$Days_Overdue__c</field>
+    </columns>
+    <columns>
+        <aggregateTypes>Sum</aggregateTypes>
+        <field>Opportunity.Payment_Milestones__r$Amount__c</field>
+    </columns>
+    <description>R4: Overdue Payment Milestones bucketed into 0-30, 31-60, 61-90, and Over 90 Days ageing tiers.</description>
+    <filter>
+        <criteriaItems>
+            <column>Opportunity.Payment_Milestones__r$Status__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value>Overdue</value>
+        </criteriaItems>
+    </filter>
+    <format>Summary</format>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>BucketField_Ageing</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>R4 Collections Ageing</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>Opportunities_with_Payment_Milestones__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>Opportunity$CloseDate</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>

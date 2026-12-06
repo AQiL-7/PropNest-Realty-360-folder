@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>Site_Visit__c$Name</field>
+    </columns>
+    <columns>
+        <field>Site_Visit__c$Project__c</field>
+    </columns>
+    <columns>
+        <field>Site_Visit__c$Status__c</field>
+    </columns>
+    <columns>
+        <field>Site_Visit__c$Interest_Level__c</field>
+    </columns>
+    <columns>
+        <field>Site_Visit__c.Units_Shown__r$Unit__c</field>
+    </columns>
+    <description>Source report for Site Visits per week line chart on PropNest Sales Command Centre dashboard.</description>
+    <format>Summary</format>
+    <groupingsDown>
+        <dateGranularity>Week</dateGranularity>
+        <field>Site_Visit__c$Visit_Date_Time__c</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>R8 Site Visits per Week</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>Site_Visits_with_Units_Shown__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>Site_Visit__c$Visit_Date_Time__c</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>

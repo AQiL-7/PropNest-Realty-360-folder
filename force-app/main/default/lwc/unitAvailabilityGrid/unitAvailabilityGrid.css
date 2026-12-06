@@ -1,0 +1,95 @@
+.grid-scroll-container {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 0.25rem;
+}
+
+.floor-row {
+    flex-wrap: nowrap;
+    min-width: max-content;
+}
+
+.floor-label {
+    min-width: 5.5rem;
+    font-weight: 700;
+    color: #3e3e3c;
+}
+
+.floor-cells {
+    flex-wrap: nowrap;
+}
+
+.unit-cell {
+    min-width: 9.5rem;
+    text-align: left;
+    cursor: pointer;
+    border-width: 2px;
+    border-style: solid;
+    transition: transform 0.1s ease-in-out, box-shadow 0.1s ease-in-out;
+}
+
+.unit-cell:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+
+.unit-cell_available {
+    background-color: #ebf7ed;
+    border-color: #2e844a;
+    color: #194e2b;
+}
+
+.unit-cell_blocked {
+    background-color: #fff6e5;
+    border-color: #dd7a01;
+    color: #6b3b00;
+}
+
+.unit-cell_booked {
+    background-color: #e8f4fd;
+    border-color: #0176d3;
+    color: #032d60;
+}
+
+.unit-cell_sold {
+    background-color: #f3f3f3;
+    border-color: #747474;
+    color: #444444;
+}
+
+.legend-chip {
+    display: inline-block;
+    padding: 0.2rem 0.65rem;
+    border-radius: 0.25rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    border: 1px solid transparent;
+}
+
+.legend-chip_available {
+    background-color: #ebf7ed;
+    border-color: #2e844a;
+    color: #194e2b;
+}
+
+.legend-chip_blocked {
+    background-color: #fff6e5;
+    border-color: #dd7a01;
+    color: #6b3b00;
+}
+
+.legend-chip_booked {
+    background-color: #e8f4fd;
+    border-color: #0176d3;
+    color: #032d60;
+}
+
+.legend-chip_sold {
+    background-color: #f3f3f3;
+    border-color: #747474;
+    color: #444444;
+}
+
+.detail-panel {
+    border-left: 4px solid #0176d3;
+}

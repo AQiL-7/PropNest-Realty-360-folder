@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Pickup_Required__c</fullName>
+    <defaultValue>false</defaultValue>
+    <inlineHelpText>Indicates whether company cab pickup is required for the visitor.</inlineHelpText>
+    <label>Pickup Required</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

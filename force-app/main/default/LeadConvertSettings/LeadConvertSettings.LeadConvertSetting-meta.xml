@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LeadConvertSettings xmlns="http://soap.sforce.com/2006/04/metadata">
+    <allowOwnerChange>true</allowOwnerChange>
+    <objectMapping>
+        <inputObject>Lead</inputObject>
+        <mappingFields>
+            <inputField>Budget__c</inputField>
+            <outputField>Budget__c</outputField>
+        </mappingFields>
+        <mappingFields>
+            <inputField>Preferred_Configuration__c</inputField>
+            <outputField>Preferred_Configuration__c</outputField>
+        </mappingFields>
+        <mappingFields>
+            <inputField>Preferred_Project__c</inputField>
+            <outputField>Project__c</outputField>
+        </mappingFields>
+        <outputObject>Opportunity</outputObject>
+    </objectMapping>
+</LeadConvertSettings>

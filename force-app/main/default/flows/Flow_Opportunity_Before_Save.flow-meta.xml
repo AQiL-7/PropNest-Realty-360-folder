@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>68.0</apiVersion>
+    <assignments>
+        <name>Assign_Numeric_Amount</name>
+        <label>Assign Numeric Amount</label>
+        <locationX>176</locationX>
+        <locationY>1019</locationY>
+        <assignmentItems>
+            <assignToReference>$Record.Deal_Amount_Numeric__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>$Record.Amount</elementReference>
+            </value>
+        </assignmentItems>
+    </assignments>
+    <assignments>
+        <name>Assign_Opp_Name</name>
+        <label>Assign Opp Name</label>
+        <locationX>44</locationX>
+        <locationY>803</locationY>
+        <assignmentItems>
+            <assignToReference>$Record.Name</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>Formula_Opp_Name</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Check_Amount_Sync</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Assign_Project_From_Unit</name>
+        <label>Assign Project From Unit</label>
+        <locationX>44</locationX>
+        <locationY>611</locationY>
+        <assignmentItems>
+            <assignToReference>$Record.Project__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>Get_Unit.Project__c</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Should_Set_Opp_Name</targetReference>
+        </connector>
+    </assignments>
+    <decisions>
+        <name>Check_Amount_Sync</name>
+        <label>Should Sync Numeric Amount?</label>
+        <locationX>308</locationX>
+        <locationY>911</locationY>
+        <defaultConnectorLabel>Skip Sync</defaultConnectorLabel>
+        <rules>
+            <name>Sync_Amount</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Amount</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Assign_Numeric_Amount</targetReference>
+            </connector>
+            <label>Sync Amount</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Has_Unit_Selected</name>
+        <label>Has Unit Selected?</label>
+        <locationX>308</locationX>
+        <locationY>287</locationY>
+        <defaultConnector>
+            <targetReference>Check_Amount_Sync</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>No Unit</defaultConnectorLabel>
+        <rules>
+            <name>Unit_Selected</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Unit__c</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Get_Unit</targetReference>
+            </connector>
+            <label>Unit Selected</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Is_Project_Blank</name>
+        <label>Is Project Blank?</label>
+        <locationX>176</locationX>
+        <locationY>503</locationY>
+        <defaultConnector>
+            <targetReference>Should_Set_Opp_Name</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Project Already Set</defaultConnectorLabel>
+        <rules>
+            <name>Project_Blank</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Project__c</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>Get_Unit.Project__c</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Assign_Project_From_Unit</targetReference>
+            </connector>
+            <label>Project Blank</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Should_Set_Opp_Name</name>
+        <label>Should Set Opp Name?</label>
+        <locationX>176</locationX>
+        <locationY>695</locationY>
+        <defaultConnector>
+            <targetReference>Check_Amount_Sync</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Keep Existing Name</defaultConnectorLabel>
+        <rules>
+            <name>Set_Opp_Name</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>Formula_Unit_Changed_Or_New</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Assign_Opp_Name</targetReference>
+            </connector>
+            <label>Set Opp Name</label>
+        </rules>
+    </decisions>
+    <description>US-13 Before-Save Flow on Opportunity: Sets Name to Account/Deal - Unit Code when Unit is chosen, copies Project from Unit when blank, and mirrors Amount to Deal_Amount_Numeric__c for sharing rules.</description>
+    <environments>Default</environments>
+    <formulas>
+        <name>Formula_Opp_Name</name>
+        <dataType>String</dataType>
+        <expression>LEFT(IF(ISBLANK({!$Record.AccountId}), {!$Record.Name}, {!$Record.Account.Name}) &amp; &quot; – &quot; &amp; BLANKVALUE({!Get_Unit.Unit_Code__c}, {!Get_Unit.Name}), 120)</expression>
+    </formulas>
+    <formulas>
+        <name>Formula_Unit_Changed_Or_New</name>
+        <dataType>Boolean</dataType>
+        <expression>ISNEW() || ISCHANGED({!$Record.Unit__c})</expression>
+    </formulas>
+    <interviewLabel>Flow Opportunity Before Save {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Flow Opportunity Before Save</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordLookups>
+        <name>Get_Unit</name>
+        <label>Get Unit</label>
+        <locationX>176</locationX>
+        <locationY>395</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Is_Project_Blank</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Id</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.Unit__c</elementReference>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>Unit__c</object>
+        <queriedFields>Id</queriedFields>
+        <queriedFields>Name</queriedFields>
+        <queriedFields>Unit_Code__c</queriedFields>
+        <queriedFields>Project__c</queriedFields>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <start>
+        <locationX>182</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Has_Unit_Selected</targetReference>
+        </connector>
+        <filterFormula>NOT(ISBLANK({!$Record.Unit__c})) || ISCHANGED({!$Record.Amount}) || (ISNEW() &amp;&amp; NOT(ISBLANK({!$Record.Amount})))</filterFormula>
+        <object>Opportunity</object>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <triggerType>RecordBeforeSave</triggerType>
+    </start>
+    <status>Active</status>
+</Flow>

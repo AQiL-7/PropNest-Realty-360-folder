@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ApprovalProcess xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <allowRecall>true</allowRecall>
+    <allowedSubmitters>
+        <type>owner</type>
+    </allowedSubmitters>
+    <approvalPageFields>
+        <field>Name</field>
+        <field>Owner</field>
+        <field>Project__c</field>
+        <field>Unit__c</field>
+        <field>Discount_Percent__c</field>
+        <field>Final_Price__c</field>
+    </approvalPageFields>
+    <approvalStep>
+        <allowDelegate>false</allowDelegate>
+        <assignedApprover>
+            <approver>
+                <name>testusera1@emapl.com</name>
+                <type>user</type>
+            </approver>
+            <whenMultipleApprovers>FirstResponse</whenMultipleApprovers>
+        </assignedApprover>
+        <description>Step 1: Sales Manager (Test User A) approves discounts above 5%.</description>
+        <label>Sales Manager Approval</label>
+        <name>Sales_Manager_Approval</name>
+    </approvalStep>
+    <approvalStep>
+        <allowDelegate>false</allowDelegate>
+        <assignedApprover>
+            <approver>
+                <name>shaikaqilhussain.0212a209ac4c@agentforce.com</name>
+                <type>user</type>
+            </approver>
+            <whenMultipleApprovers>FirstResponse</whenMultipleApprovers>
+        </assignedApprover>
+        <description>Step 2: Sales Director approves discounts exceeding 10%.</description>
+        <entryCriteria>
+            <formula>Discount_Percent__c &gt; 0.10</formula>
+        </entryCriteria>
+        <label>Sales Director Approval</label>
+        <name>Sales_Director_Approval</name>
+        <rejectBehavior>
+            <type>RejectRequest</type>
+        </rejectBehavior>
+    </approvalStep>
+    <description>US-16 Opportunity Discount Approval Process: Discounts &gt; 5% require Sales Manager approval; discounts &gt; 10% also require Sales Director approval.</description>
+    <enableMobileDeviceAccess>false</enableMobileDeviceAccess>
+    <entryCriteria>
+        <formula>Discount_Percent__c &gt; 0.05 &amp;&amp; NOT(Discount_Approved__c)</formula>
+    </entryCriteria>
+    <finalApprovalActions>
+        <action>
+            <name>Approve_Discount_Flag</name>
+            <type>FieldUpdate</type>
+        </action>
+    </finalApprovalActions>
+    <finalApprovalRecordLock>false</finalApprovalRecordLock>
+    <finalRejectionActions>
+        <action>
+            <name>Discount_Rejected_Alert</name>
+            <type>Alert</type>
+        </action>
+        <action>
+            <name>Reset_Discount_Percent</name>
+            <type>FieldUpdate</type>
+        </action>
+    </finalRejectionActions>
+    <finalRejectionRecordLock>false</finalRejectionRecordLock>
+    <label>Opportunity Discount Approval</label>
+    <processOrder>1</processOrder>
+    <recordEditability>AdminOnly</recordEditability>
+    <showApprovalHistory>true</showApprovalHistory>
+</ApprovalProcess>

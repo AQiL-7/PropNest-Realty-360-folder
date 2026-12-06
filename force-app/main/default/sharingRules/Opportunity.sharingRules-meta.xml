@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SharingRules xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sharingCriteriaRules>
+        <fullName>High_Value_Bookings_Finance_Review</fullName>
+        <accessLevel>Read</accessLevel>
+        <description>Grants Finance Review public group Read Only access to Opportunities with Amount above INR 2 crore.</description>
+        <label>High Value Bookings Finance Review</label>
+        <sharedTo>
+            <group>Finance_Review</group>
+        </sharedTo>
+        <criteriaItems>
+            <field>Deal_Amount_Numeric__c</field>
+            <operation>greaterThan</operation>
+            <value>20000000</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+</SharingRules>

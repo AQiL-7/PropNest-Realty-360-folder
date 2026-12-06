@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VR_03_Unit_Must_Match_Project</fullName>
+    <active>true</active>
+    <description>VR-03: The selected Unit on Opportunity must belong to the Opportunity&apos;s Project.</description>
+    <errorConditionFormula>NOT($Permission.Bypass_Validation) &amp;&amp;
+NOT(ISBLANK(Unit__c)) &amp;&amp;
+NOT(ISBLANK(Project__c)) &amp;&amp;
+Unit__r.Project__c &lt;&gt; Project__c</errorConditionFormula>
+    <errorDisplayField>Unit__c</errorDisplayField>
+    <errorMessage>VR-03: The selected Unit does not belong to this Opportunity&apos;s Project.</errorMessage>
+</ValidationRule>

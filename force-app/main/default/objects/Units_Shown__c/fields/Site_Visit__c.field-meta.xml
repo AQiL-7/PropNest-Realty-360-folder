@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Site_Visit__c</fullName>
+    <inlineHelpText>Primary parent Site Visit on which this unit was shown.</inlineHelpText>
+    <label>Site Visit</label>
+    <referenceTo>Site_Visit__c</referenceTo>
+    <relationshipLabel>Units Shown</relationshipLabel>
+    <relationshipName>Units_Shown</relationshipName>
+    <relationshipOrder>0</relationshipOrder>
+    <reparentableMasterDetail>false</reparentableMasterDetail>
+    <trackTrending>false</trackTrending>
+    <type>MasterDetail</type>
+    <writeRequiresMasterRead>false</writeRequiresMasterRead>
+</CustomField>

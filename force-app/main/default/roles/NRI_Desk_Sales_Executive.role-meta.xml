@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Role xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseAccessLevel>Edit</caseAccessLevel>
+    <contactAccessLevel>Edit</contactAccessLevel>
+    <description>Handles NRI buyer leads and opportunities.</description>
+    <mayForecastManagerShare>false</mayForecastManagerShare>
+    <name>NRI Desk Sales Executive</name>
+    <opportunityAccessLevel>Edit</opportunityAccessLevel>
+    <parentRole>NRI_Desk_Sales_Manager</parentRole>
+</Role>

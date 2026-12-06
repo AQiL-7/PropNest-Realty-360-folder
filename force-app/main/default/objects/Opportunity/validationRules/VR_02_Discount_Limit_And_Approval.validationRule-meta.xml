@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VR_02_Discount_Limit_And_Approval</fullName>
+    <active>true</active>
+    <description>VR-02: Discount % can never exceed 15%, and a deal with Discount % above 5% cannot reach Closed Won unless Discount Approved is true.</description>
+    <errorConditionFormula>NOT($Permission.Bypass_Validation) &amp;&amp;
+(
+    Discount_Percent__c &gt; 0.15 ||
+    (
+        ISPICKVAL(StageName, &apos;Closed Won&apos;) &amp;&amp;
+        Discount_Percent__c &gt; 0.05 &amp;&amp;
+        NOT(Discount_Approved__c)
+    )
+)</errorConditionFormula>
+    <errorDisplayField>Discount_Percent__c</errorDisplayField>
+    <errorMessage>VR-02: Discount % cannot exceed 15%, and discounts above 5% must be approved before Closed Won.</errorMessage>
+</ValidationRule>

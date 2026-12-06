@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <description>Auto-response thank-you email sent to new web and enquiry leads with project brochure link.</description>
+    <encodingKey>UTF-8</encodingKey>
+    <name>PropNest Enquiry Thank You</name>
+    <style>none</style>
+    <subject>Thank you for your enquiry with PropNest Realty</subject>
+    <type>text</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

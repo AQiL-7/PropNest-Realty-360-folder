@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AutoResponseRules xmlns="http://soap.sforce.com/2006/04/metadata">
+    <autoResponseRule>
+        <fullName>PropNest_Lead_Auto_Response</fullName>
+        <active>true</active>
+        <ruleEntry>
+            <criteriaItems>
+                <field>Lead.Email</field>
+                <operation>notEqual</operation>
+                <value/>
+            </criteriaItems>
+            <senderEmail>shaikaqilhussain@gmail.com</senderEmail>
+            <senderName>PropNest Realty 360</senderName>
+            <template>PropNest_Templates/PropNest_Enquiry_Thank_You</template>
+        </ruleEntry>
+    </autoResponseRule>
+</AutoResponseRules>

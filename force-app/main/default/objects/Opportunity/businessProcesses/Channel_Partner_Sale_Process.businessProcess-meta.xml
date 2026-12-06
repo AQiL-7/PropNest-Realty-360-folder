@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BusinessProcess xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Channel_Partner_Sale_Process</fullName>
+    <description>Sales stages for channel-partner referred apartment sales at PropNest Realty.</description>
+    <isActive>true</isActive>
+    <values>
+        <fullName>Enquiry</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Site Visit Done</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Negotiation</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Booking</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Agreement Signed</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Closed Won</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Closed Lost</fullName>
+        <default>false</default>
+    </values>
+</BusinessProcess>

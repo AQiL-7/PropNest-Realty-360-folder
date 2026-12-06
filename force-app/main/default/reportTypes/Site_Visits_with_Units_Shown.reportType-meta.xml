@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReportType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <baseObject>Site_Visit__c</baseObject>
+    <category>other</category>
+    <deployed>true</deployed>
+    <description>Site Visits with Units Shown junction records for coordinator and buyer-interest reporting.</description>
+    <join>
+        <outerJoin>false</outerJoin>
+        <relationship>Units_Shown__r</relationship>
+    </join>
+    <label>Site Visits with Units Shown</label>
+    <sections>
+        <columns>
+            <checkedByDefault>true</checkedByDefault>
+            <field>Name</field>
+            <table>Site_Visit__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>true</checkedByDefault>
+            <field>Visit_Date_Time__c</field>
+            <table>Site_Visit__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>true</checkedByDefault>
+            <field>Status__c</field>
+            <table>Site_Visit__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>true</checkedByDefault>
+            <field>Interest_Level__c</field>
+            <table>Site_Visit__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>true</checkedByDefault>
+            <field>Project__c</field>
+            <table>Site_Visit__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>true</checkedByDefault>
+            <field>Opportunity__c</field>
+            <table>Site_Visit__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>true</checkedByDefault>
+            <field>Units_Shown_Count__c</field>
+            <table>Site_Visit__c</table>
+        </columns>
+        <masterLabel>Site Visits</masterLabel>
+    </sections>
+    <sections>
+        <columns>
+            <checkedByDefault>true</checkedByDefault>
+            <field>Name</field>
+            <table>Site_Visit__c.Units_Shown__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>true</checkedByDefault>
+            <field>Unit__c</field>
+            <table>Site_Visit__c.Units_Shown__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>true</checkedByDefault>
+            <field>Buyer_Reaction__c</field>
+            <table>Site_Visit__c.Units_Shown__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>true</checkedByDefault>
+            <field>Notes__c</field>
+            <table>Site_Visit__c.Units_Shown__r</table>
+        </columns>
+        <masterLabel>Units Shown</masterLabel>
+    </sections>
+</ReportType>

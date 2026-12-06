@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PropNest Realty 360 — Enquiry Form</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; background: #f4f6f9; color: #16325c; margin: 0; padding: 2rem; }
+    .card { max-width: 520px; margin: 0 auto; background: #fff; border-radius: 8px; padding: 2rem; box-shadow: 0 2px 10px rgba(0,0,0,0.08); }
+    h1 { margin-top: 0; font-size: 1.4rem; color: #0176d3; }
+    label { display: block; margin-top: 1rem; font-weight: 600; font-size: 0.9rem; }
+    input, select { width: 100%; padding: 0.55rem; margin-top: 0.35rem; border: 1px solid #c9c9c9; border-radius: 4px; box-sizing: border-box; }
+    button { margin-top: 1.5rem; width: 100%; padding: 0.75rem; background: #0176d3; color: #fff; border: none; border-radius: 4px; font-size: 1rem; font-weight: 600; cursor: pointer; }
+    button:hover { background: #014486; }
+    .note { font-size: 0.8rem; color: #5c5c5c; margin-top: 1rem; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>PropNest Realty 360 — Property Enquiry</h1>
+    <form action="https://webto.salesforce.com/servlet/servlet.WebToLead?encoding=UTF-8&amp;orgId=00Dg700000JGcMX" method="POST">
+      <input type="hidden" name="oid" value="00Dg700000JGcMX" />
+      <input type="hidden" name="retURL" value="https://www.salesforce.com" />
+      <input type="hidden" name="lead_source" value="Web" />
+
+      <label for="first_name">First Name</label>
+      <input id="first_name" maxlength="40" name="first_name" type="text" required />
+
+      <label for="last_name">Last Name</label>
+      <input id="last_name" maxlength="80" name="last_name" type="text" required />
+
+      <label for="company">Household / Company</label>
+      <input id="company" maxlength="40" name="company" type="text" value="Individual Buyer" required />
+
+      <label for="email">Email</label>
+      <input id="email" maxlength="80" name="email" type="email" required />
+
+      <label for="mobile">Mobile</label>
+      <input id="mobile" maxlength="40" name="mobile" type="tel" required />
+
+      <label for="00Ng700001cvcLd">Country of Residence</label>
+      <select id="00Ng700001cvcLd" name="00Ng700001cvcLd" title="Country of Residence" required>
+        <option value="India">India</option>
+        <option value="United States">United States</option>
+        <option value="United Arab Emirates">United Arab Emirates</option>
+      </select>
+
+      <label for="00Ng700001cvcLg">Preferred Project (Salesforce Project ID)</label>
+      <input id="00Ng700001cvcLg" maxlength="18" name="00Ng700001cvcLg" type="text" placeholder="Optional 18-char Project__c Id" />
+
+      <label for="00Ng700001cvcLf">Preferred Configuration</label>
+      <select id="00Ng700001cvcLf" name="00Ng700001cvcLf" title="Preferred Configuration">
+        <option value="">-- Select --</option>
+        <option value="1BHK">1BHK</option>
+        <option value="2BHK">2BHK</option>
+        <option value="3BHK">3BHK</option>
+        <option value="4BHK">4BHK</option>
+      </select>
+
+      <label for="00Ng700001cvcLb">Budget (INR ₹)</label>
+      <input id="00Ng700001cvcLb" name="00Ng700001cvcLb" type="number" step="100000" placeholder="12500000" />
+
+      <button type="submit">Request Callback</button>
+      <p class="note">Ensure Web-to-Lead is enabled in Salesforce Setup before submitting.</p>
+    </form>
+  </div>
+</body>
+</html>

@@ -1,0 +1,11 @@
+Dear {!Lead.FirstName} {!Lead.LastName},
+
+Thank you for your interest in PropNest Realty!
+
+We have received your enquiry for {!Lead.Preferred_Configuration__c} apartments and assigned it to our dedicated advisory team ({!Lead.Country_of_Residence__c}). A property advisor will call you within the hour.
+
+Download our digital project brochure here:
+https://propnestrealty.example.com/brochures/propnest-projects-2026.pdf
+
+Warm regards,
+PropNest Realty 360 Sales Team

@@ -1,0 +1,170 @@
+<template>
+    <lightning-card title="Unit Availability Grid" icon-name="standard:home">
+        <div slot="actions" class="slds-grid slds-gutters_x-small slds-wrap">
+            <div class="slds-col">
+                <lightning-combobox
+                    name="configurationFilter"
+                    label="Configuration"
+                    variant="label-hidden"
+                    value={selectedConfiguration}
+                    options={configOptions}
+                    onchange={handleConfigChange}>
+                </lightning-combobox>
+            </div>
+            <div class="slds-col">
+                <lightning-combobox
+                    name="facingFilter"
+                    label="Facing"
+                    variant="label-hidden"
+                    value={selectedFacing}
+                    options={facingOptions}
+                    onchange={handleFacingChange}>
+                </lightning-combobox>
+            </div>
+        </div>
+
+        <div class="slds-p-around_medium">
+            <!-- Status Legend -->
+            <div class="slds-grid slds-wrap slds-gutters_x-small slds-m-bottom_medium legend-row">
+                <div class="slds-col slds-grow-none">
+                    <span class="legend-chip legend-chip_available">Available</span>
+                </div>
+                <div class="slds-col slds-grow-none">
+                    <span class="legend-chip legend-chip_blocked">Blocked</span>
+                </div>
+                <div class="slds-col slds-grow-none">
+                    <span class="legend-chip legend-chip_booked">Booked</span>
+                </div>
+                <div class="slds-col slds-grow-none">
+                    <span class="legend-chip legend-chip_sold">Sold</span>
+                </div>
+            </div>
+
+            <!-- Loading State -->
+            <template lwc:if={isLoading}>
+                <div class="slds-is-relative slds-p-vertical_xx-large">
+                    <lightning-spinner alternative-text="Loading unit availability" size="medium"></lightning-spinner>
+                </div>
+            </template>
+
+            <!-- Error State -->
+            <template lwc:elseif={errorMessage}>
+                <div class="slds-notify slds-notify_alert slds-alert_error" role="alert">
+                    <span class="slds-assistive-text">error</span>
+                    <h2>{errorMessage}</h2>
+                </div>
+            </template>
+
+            <!-- Empty State -->
+            <template lwc:elseif={isEmptyState}>
+                <div class="slds-box slds-theme_shade slds-text-align_center slds-p-vertical_large">
+                    <p class="slds-text-heading_small">No units match the selected filters.</p>
+                    <p class="slds-text-body_small slds-text-color_weak slds-m-top_x-small">
+                        Adjust Configuration or Facing filters, or add Unit records to this Project.
+                    </p>
+                </div>
+            </template>
+
+            <!-- Tower / Floor Grid -->
+            <template lwc:elseif={hasVisibleUnits}>
+                <template for:each={filteredTowers} for:item="tower">
+                    <section key={tower.towerName} class="slds-m-bottom_large">
+                        <h3 class="slds-text-heading_small slds-m-bottom_small slds-border_bottom slds-p-bottom_xx-small">
+                            Tower: {tower.towerName}
+                        </h3>
+                        <div class="grid-scroll-container">
+                            <template for:each={tower.floors} for:item="floor">
+                                <div key={floor.floorNumber} class="floor-row slds-grid slds-grid_vertical-align-center slds-m-bottom_x-small">
+                                    <div class="floor-label slds-text-title_caps slds-p-right_small">
+                                        {floor.floorLabel}
+                                    </div>
+                                    <div class="slds-grid slds-gutters_xx-small floor-cells">
+                                        <template for:each={floor.units} for:item="unit">
+                                            <div key={unit.Id} class="slds-col slds-grow-none">
+                                                <button
+                                                    type="button"
+                                                    class={unit.cellClass}
+                                                    data-unit-id={unit.Id}
+                                                    onclick={handleUnitClick}>
+                                                    <div class="slds-text-title_bold">{unit.Unit_Code__c}</div>
+                                                    <div class="slds-text-body_small">{unit.Configuration__c} · {unit.Facing__c}</div>
+                                                    <div class="slds-text-body_small">{unit.formattedPrice}</div>
+                                                </button>
+                                            </div>
+                                        </template>
+                                    </div>
+                                </div>
+                            </template>
+                        </div>
+                    </section>
+                </template>
+            </template>
+
+            <!-- Selected Unit Detail & Hold Panel -->
+            <template lwc:if={selectedUnit}>
+                <section class="slds-box slds-theme_default slds-m-top_medium detail-panel">
+                    <div class="slds-grid slds-grid_align-spread slds-grid_vertical-align-center slds-m-bottom_small">
+                        <h4 class="slds-text-heading_small">
+                            Unit Details: {selectedUnit.Unit_Code__c}
+                        </h4>
+                        <lightning-button-icon
+                            icon-name="utility:close"
+                            alternative-text="Close details"
+                            onclick={handleCloseDetail}>
+                        </lightning-button-icon>
+                    </div>
+                    <div class="slds-grid slds-wrap slds-gutters_small">
+                        <div class="slds-col slds-size_1-of-2 slds-medium-size_1-of-4">
+                            <span class="slds-text-color_weak">Tower / Floor:</span>
+                            <p>{selectedUnit.Tower__c} / Floor {selectedUnit.Floor__c}</p>
+                        </div>
+                        <div class="slds-col slds-size_1-of-2 slds-medium-size_1-of-4">
+                            <span class="slds-text-color_weak">Configuration:</span>
+                            <p>{selectedUnit.Configuration__c}</p>
+                        </div>
+                        <div class="slds-col slds-size_1-of-2 slds-medium-size_1-of-4">
+                            <span class="slds-text-color_weak">Carpet Area:</span>
+                            <p>{selectedUnit.Carpet_Area_in_sq_ft__c} sq ft</p>
+                        </div>
+                        <div class="slds-col slds-size_1-of-2 slds-medium-size_1-of-4">
+                            <span class="slds-text-color_weak">List Price:</span>
+                            <p>{selectedUnit.formattedPrice}</p>
+                        </div>
+                    </div>
+
+                    <template lwc:if={selectedUnit.isAvailable}>
+                        <div class="slds-m-top_medium slds-p-top_small slds-border_top">
+                            <template lwc:if={hasOpenOpportunities}>
+                                <div class="slds-grid slds-wrap slds-gutters_small slds-grid_vertical-align-end">
+                                    <div class="slds-col slds-size_1-of-1 slds-medium-size_2-of-3">
+                                        <lightning-combobox
+                                            name="holdOpportunity"
+                                            label="Hold for Opportunity"
+                                            placeholder="Select one of your open Opportunities..."
+                                            value={selectedOpportunityId}
+                                            options={opportunityOptions}
+                                            onchange={handleOpportunityChange}>
+                                        </lightning-combobox>
+                                    </div>
+                                    <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-3">
+                                        <lightning-button
+                                            variant="brand"
+                                            label="Hold for Opportunity"
+                                            disabled={isHoldDisabled}
+                                            onclick={handleHoldUnit}>
+                                        </lightning-button>
+                                    </div>
+                                </div>
+                            </template>
+                            <template lwc:else>
+                                <p class="slds-text-body_small slds-text-color_weak">
+                                    You have no open Opportunities on this Project to place a hold.
+                                </p>
+                            </template>
+                        </div>
+                    </template>
+                </section>
+            </template>
+        </div>
+    </lightning-card>
+</template>

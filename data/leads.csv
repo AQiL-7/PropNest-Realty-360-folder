@@ -1,0 +1,101 @@
+FirstName,LastName,Company,Email,MobilePhone,LeadSource,Status,Country_of_Residence__c,Buyer_Type__c,Preferred_Configuration__c,Budget__c,Preferred_Project__r.RERA_Registration_Number__c
+Aarav,Sharma,Aarav Sharma Household,propnest.lead1@example.com,9876510001,Web,Open - Not Contacted,India,Investor,1BHK,8500000,P51900012345
+Vivaan,Sharma,Vivaan Sharma Household,propnest.lead2@example.com,9876510002,Phone Inquiry,Open - Not Contacted,India,End User,2BHK,12500000,PRM-KA-RERA-202501
+Aditya,Sharma,Aditya Sharma Household,propnest.lead3@example.com,9876510003,Walk-in,Open - Not Contacted,India,Investor,3BHK,17500000,P02400009876
+Vihaan,Sharma,Vihaan Sharma Household,propnest.lead4@example.com,9876510004,Channel Partner,Open - Not Contacted,India,End User,4BHK,26000000,P51900012345
+Arjun,Sharma,Arjun Sharma Household,propnest.lead5@example.com,9876510005,Web,Open - Not Contacted,India,Investor,1BHK,8500000,PRM-KA-RERA-202501
+Sai,Sharma,Sai Sharma Household,propnest.lead6@example.com,9876510006,Phone Inquiry,Open - Not Contacted,India,End User,2BHK,12500000,P02400009876
+Reyansh,Sharma,Reyansh Sharma Household,propnest.lead7@example.com,9876510007,Walk-in,Open - Not Contacted,India,Investor,3BHK,17500000,P51900012345
+Ayaan,Sharma,Ayaan Sharma Household,propnest.lead8@example.com,4155520008,Channel Partner,Open - Not Contacted,United States,End User,4BHK,26000000,PRM-KA-RERA-202501
+Krishna,Sharma,Krishna Sharma Household,propnest.lead9@example.com,505530009,Web,Open - Not Contacted,United Arab Emirates,Investor,1BHK,8500000,P02400009876
+Ishaan,Sharma,Ishaan Sharma Household,propnest.lead10@example.com,9876510010,Phone Inquiry,Open - Not Contacted,India,End User,2BHK,12500000,P51900012345
+Ananya,Patel,Ananya Patel Household,propnest.lead11@example.com,9876510011,Walk-in,Open - Not Contacted,India,Investor,3BHK,17500000,PRM-KA-RERA-202501
+Diya,Patel,Diya Patel Household,propnest.lead12@example.com,9876510012,Channel Partner,Open - Not Contacted,India,End User,4BHK,26000000,P02400009876
+Saanvi,Patel,Saanvi Patel Household,propnest.lead13@example.com,9876510013,Web,Open - Not Contacted,India,Investor,1BHK,8500000,P51900012345
+Aadhya,Patel,Aadhya Patel Household,propnest.lead14@example.com,9876510014,Phone Inquiry,Open - Not Contacted,India,End User,2BHK,12500000,PRM-KA-RERA-202501
+Kavya,Patel,Kavya Patel Household,propnest.lead15@example.com,9876510015,Walk-in,Open - Not Contacted,India,Investor,3BHK,17500000,P02400009876
+Meera,Patel,Meera Patel Household,propnest.lead16@example.com,9876510016,Channel Partner,Open - Not Contacted,India,End User,4BHK,26000000,P51900012345
+Riya,Patel,Riya Patel Household,propnest.lead17@example.com,9876510017,Web,Open - Not Contacted,India,Investor,1BHK,8500000,PRM-KA-RERA-202501
+Neha,Patel,Neha Patel Household,propnest.lead18@example.com,4155520018,Phone Inquiry,Open - Not Contacted,United States,End User,2BHK,12500000,P02400009876
+Priya,Patel,Priya Patel Household,propnest.lead19@example.com,505530019,Walk-in,Open - Not Contacted,United Arab Emirates,Investor,3BHK,17500000,P51900012345
+Rohan,Patel,Rohan Patel Household,propnest.lead20@example.com,9876510020,Channel Partner,Open - Not Contacted,India,End User,4BHK,26000000,PRM-KA-RERA-202501
+Aarav,Reddy,Aarav Reddy Household,propnest.lead21@example.com,9876510021,Web,Open - Not Contacted,India,Investor,1BHK,8500000,P02400009876
+Vivaan,Reddy,Vivaan Reddy Household,propnest.lead22@example.com,9876510022,Phone Inquiry,Open - Not Contacted,India,End User,2BHK,12500000,P51900012345
+Aditya,Reddy,Aditya Reddy Household,propnest.lead23@example.com,9876510023,Walk-in,Open - Not Contacted,India,Investor,3BHK,17500000,PRM-KA-RERA-202501
+Vihaan,Reddy,Vihaan Reddy Household,propnest.lead24@example.com,9876510024,Channel Partner,Open - Not Contacted,India,End User,4BHK,26000000,P02400009876
+Arjun,Reddy,Arjun Reddy Household,propnest.lead25@example.com,9876510025,Web,Open - Not Contacted,India,Investor,1BHK,8500000,P51900012345
+Sai,Reddy,Sai Reddy Household,propnest.lead26@example.com,9876510026,Phone Inquiry,Open - Not Contacted,India,End User,2BHK,12500000,PRM-KA-RERA-202501
+Reyansh,Reddy,Reyansh Reddy Household,propnest.lead27@example.com,9876510027,Walk-in,Open - Not Contacted,India,Investor,3BHK,17500000,P02400009876
+Ayaan,Reddy,Ayaan Reddy Household,propnest.lead28@example.com,4155520028,Channel Partner,Open - Not Contacted,United States,End User,4BHK,26000000,P51900012345
+Krishna,Reddy,Krishna Reddy Household,propnest.lead29@example.com,505530029,Web,Open - Not Contacted,United Arab Emirates,Investor,1BHK,8500000,PRM-KA-RERA-202501
+Ishaan,Reddy,Ishaan Reddy Household,propnest.lead30@example.com,9876510030,Phone Inquiry,Open - Not Contacted,India,End User,2BHK,12500000,P02400009876
+Ananya,Kulkarni,Ananya Kulkarni Household,propnest.lead31@example.com,9876510031,Walk-in,Open - Not Contacted,India,Investor,3BHK,17500000,P51900012345
+Diya,Kulkarni,Diya Kulkarni Household,propnest.lead32@example.com,9876510032,Channel Partner,Open - Not Contacted,India,End User,4BHK,26000000,PRM-KA-RERA-202501
+Saanvi,Kulkarni,Saanvi Kulkarni Household,propnest.lead33@example.com,9876510033,Web,Open - Not Contacted,India,Investor,1BHK,8500000,P02400009876
+Aadhya,Kulkarni,Aadhya Kulkarni Household,propnest.lead34@example.com,9876510034,Phone Inquiry,Open - Not Contacted,India,End User,2BHK,12500000,P51900012345
+Kavya,Kulkarni,Kavya Kulkarni Household,propnest.lead35@example.com,9876510035,Walk-in,Open - Not Contacted,India,Investor,3BHK,17500000,PRM-KA-RERA-202501
+Meera,Kulkarni,Meera Kulkarni Household,propnest.lead36@example.com,9876510036,Channel Partner,Open - Not Contacted,India,End User,4BHK,26000000,P02400009876
+Riya,Kulkarni,Riya Kulkarni Household,propnest.lead37@example.com,9876510037,Web,Open - Not Contacted,India,Investor,1BHK,8500000,P51900012345
+Neha,Kulkarni,Neha Kulkarni Household,propnest.lead38@example.com,4155520038,Phone Inquiry,Open - Not Contacted,United States,End User,2BHK,12500000,PRM-KA-RERA-202501
+Priya,Kulkarni,Priya Kulkarni Household,propnest.lead39@example.com,505530039,Walk-in,Open - Not Contacted,United Arab Emirates,Investor,3BHK,17500000,P02400009876
+Rohan,Kulkarni,Rohan Kulkarni Household,propnest.lead40@example.com,9876510040,Channel Partner,Open - Not Contacted,India,End User,4BHK,26000000,P51900012345
+Aarav,Nair,Aarav Nair Household,propnest.lead41@example.com,9876510041,Web,Open - Not Contacted,India,Investor,1BHK,8500000,PRM-KA-RERA-202501
+Vivaan,Nair,Vivaan Nair Household,propnest.lead42@example.com,9876510042,Phone Inquiry,Open - Not Contacted,India,End User,2BHK,12500000,P02400009876
+Aditya,Nair,Aditya Nair Household,propnest.lead43@example.com,9876510043,Walk-in,Open - Not Contacted,India,Investor,3BHK,17500000,P51900012345
+Vihaan,Nair,Vihaan Nair Household,propnest.lead44@example.com,9876510044,Channel Partner,Open - Not Contacted,India,End User,4BHK,26000000,PRM-KA-RERA-202501
+Arjun,Nair,Arjun Nair Household,propnest.lead45@example.com,9876510045,Web,Open - Not Contacted,India,Investor,1BHK,8500000,P02400009876
+Sai,Nair,Sai Nair Household,propnest.lead46@example.com,9876510046,Phone Inquiry,Open - Not Contacted,India,End User,2BHK,12500000,P51900012345
+Reyansh,Nair,Reyansh Nair Household,propnest.lead47@example.com,9876510047,Walk-in,Open - Not Contacted,India,Investor,3BHK,17500000,PRM-KA-RERA-202501
+Ayaan,Nair,Ayaan Nair Household,propnest.lead48@example.com,4155520048,Channel Partner,Open - Not Contacted,United States,End User,4BHK,26000000,P02400009876
+Krishna,Nair,Krishna Nair Household,propnest.lead49@example.com,505530049,Web,Open - Not Contacted,United Arab Emirates,Investor,1BHK,8500000,P51900012345
+Ishaan,Nair,Ishaan Nair Household,propnest.lead50@example.com,9876510050,Phone Inquiry,Open - Not Contacted,India,End User,2BHK,12500000,PRM-KA-RERA-202501
+Ananya,Iyer,Ananya Iyer Household,propnest.lead51@example.com,9876510051,Walk-in,Open - Not Contacted,India,Investor,3BHK,17500000,P02400009876
+Diya,Iyer,Diya Iyer Household,propnest.lead52@example.com,9876510052,Channel Partner,Open - Not Contacted,India,End User,4BHK,26000000,P51900012345
+Saanvi,Iyer,Saanvi Iyer Household,propnest.lead53@example.com,9876510053,Web,Open - Not Contacted,India,Investor,1BHK,8500000,PRM-KA-RERA-202501
+Aadhya,Iyer,Aadhya Iyer Household,propnest.lead54@example.com,9876510054,Phone Inquiry,Open - Not Contacted,India,End User,2BHK,12500000,P02400009876
+Kavya,Iyer,Kavya Iyer Household,propnest.lead55@example.com,9876510055,Walk-in,Open - Not Contacted,India,Investor,3BHK,17500000,P51900012345
+Meera,Iyer,Meera Iyer Household,propnest.lead56@example.com,9876510056,Channel Partner,Open - Not Contacted,India,End User,4BHK,26000000,PRM-KA-RERA-202501
+Riya,Iyer,Riya Iyer Household,propnest.lead57@example.com,9876510057,Web,Open - Not Contacted,India,Investor,1BHK,8500000,P02400009876
+Neha,Iyer,Neha Iyer Household,propnest.lead58@example.com,4155520058,Phone Inquiry,Open - Not Contacted,United States,End User,2BHK,12500000,P51900012345
+Priya,Iyer,Priya Iyer Household,propnest.lead59@example.com,505530059,Walk-in,Open - Not Contacted,United Arab Emirates,Investor,3BHK,17500000,PRM-KA-RERA-202501
+Rohan,Iyer,Rohan Iyer Household,propnest.lead60@example.com,9876510060,Channel Partner,Open - Not Contacted,India,End User,4BHK,26000000,P02400009876
+Aarav,Deshmukh,Aarav Deshmukh Household,propnest.lead61@example.com,9876510061,Web,Open - Not Contacted,India,Investor,1BHK,8500000,P51900012345
+Vivaan,Deshmukh,Vivaan Deshmukh Household,propnest.lead62@example.com,9876510062,Phone Inquiry,Open - Not Contacted,India,End User,2BHK,12500000,PRM-KA-RERA-202501
+Aditya,Deshmukh,Aditya Deshmukh Household,propnest.lead63@example.com,9876510063,Walk-in,Open - Not Contacted,India,Investor,3BHK,17500000,P02400009876
+Vihaan,Deshmukh,Vihaan Deshmukh Household,propnest.lead64@example.com,9876510064,Channel Partner,Open - Not Contacted,India,End User,4BHK,26000000,P51900012345
+Arjun,Deshmukh,Arjun Deshmukh Household,propnest.lead65@example.com,9876510065,Web,Open - Not Contacted,India,Investor,1BHK,8500000,PRM-KA-RERA-202501
+Sai,Deshmukh,Sai Deshmukh Household,propnest.lead66@example.com,9876510066,Phone Inquiry,Open - Not Contacted,India,End User,2BHK,12500000,P02400009876
+Reyansh,Deshmukh,Reyansh Deshmukh Household,propnest.lead67@example.com,9876510067,Walk-in,Open - Not Contacted,India,Investor,3BHK,17500000,P51900012345
+Ayaan,Deshmukh,Ayaan Deshmukh Household,propnest.lead68@example.com,4155520068,Channel Partner,Open - Not Contacted,United States,End User,4BHK,26000000,PRM-KA-RERA-202501
+Krishna,Deshmukh,Krishna Deshmukh Household,propnest.lead69@example.com,505530069,Web,Open - Not Contacted,United Arab Emirates,Investor,1BHK,8500000,P02400009876
+Ishaan,Deshmukh,Ishaan Deshmukh Household,propnest.lead70@example.com,9876510070,Phone Inquiry,Open - Not Contacted,India,End User,2BHK,12500000,P51900012345
+Ananya,Rao,Ananya Rao Household,propnest.lead71@example.com,9876510071,Walk-in,Open - Not Contacted,India,Investor,3BHK,17500000,PRM-KA-RERA-202501
+Diya,Rao,Diya Rao Household,propnest.lead72@example.com,9876510072,Channel Partner,Open - Not Contacted,India,End User,4BHK,26000000,P02400009876
+Saanvi,Rao,Saanvi Rao Household,propnest.lead73@example.com,9876510073,Web,Open - Not Contacted,India,Investor,1BHK,8500000,P51900012345
+Aadhya,Rao,Aadhya Rao Household,propnest.lead74@example.com,9876510074,Phone Inquiry,Open - Not Contacted,India,End User,2BHK,12500000,PRM-KA-RERA-202501
+Kavya,Rao,Kavya Rao Household,propnest.lead75@example.com,9876510075,Walk-in,Open - Not Contacted,India,Investor,3BHK,17500000,P02400009876
+Meera,Rao,Meera Rao Household,propnest.lead76@example.com,9876510076,Channel Partner,Open - Not Contacted,India,End User,4BHK,26000000,P51900012345
+Riya,Rao,Riya Rao Household,propnest.lead77@example.com,9876510077,Web,Open - Not Contacted,India,Investor,1BHK,8500000,PRM-KA-RERA-202501
+Neha,Rao,Neha Rao Household,propnest.lead78@example.com,4155520078,Phone Inquiry,Open - Not Contacted,United States,End User,2BHK,12500000,P02400009876
+Priya,Rao,Priya Rao Household,propnest.lead79@example.com,505530079,Walk-in,Open - Not Contacted,United Arab Emirates,Investor,3BHK,17500000,P51900012345
+Rohan,Rao,Rohan Rao Household,propnest.lead80@example.com,9876510080,Channel Partner,Open - Not Contacted,India,End User,4BHK,26000000,PRM-KA-RERA-202501
+Aarav,Verma,Aarav Verma Household,propnest.lead81@example.com,9876510081,Web,Open - Not Contacted,India,Investor,1BHK,8500000,P02400009876
+Vivaan,Verma,Vivaan Verma Household,propnest.lead82@example.com,9876510082,Phone Inquiry,Open - Not Contacted,India,End User,2BHK,12500000,P51900012345
+Aditya,Verma,Aditya Verma Household,propnest.lead83@example.com,9876510083,Walk-in,Open - Not Contacted,India,Investor,3BHK,17500000,PRM-KA-RERA-202501
+Vihaan,Verma,Vihaan Verma Household,propnest.lead84@example.com,9876510084,Channel Partner,Open - Not Contacted,India,End User,4BHK,26000000,P02400009876
+Arjun,Verma,Arjun Verma Household,propnest.lead85@example.com,9876510085,Web,Open - Not Contacted,India,Investor,1BHK,8500000,P51900012345
+Sai,Verma,Sai Verma Household,propnest.lead86@example.com,9876510086,Phone Inquiry,Open - Not Contacted,India,End User,2BHK,12500000,PRM-KA-RERA-202501
+Reyansh,Verma,Reyansh Verma Household,propnest.lead87@example.com,9876510087,Walk-in,Open - Not Contacted,India,Investor,3BHK,17500000,P02400009876
+Ayaan,Verma,Ayaan Verma Household,propnest.lead88@example.com,4155520088,Channel Partner,Open - Not Contacted,United States,End User,4BHK,26000000,P51900012345
+Krishna,Verma,Krishna Verma Household,propnest.lead89@example.com,505530089,Web,Open - Not Contacted,United Arab Emirates,Investor,1BHK,8500000,PRM-KA-RERA-202501
+Ishaan,Verma,Ishaan Verma Household,propnest.lead90@example.com,9876510090,Phone Inquiry,Open - Not Contacted,India,End User,2BHK,12500000,P02400009876
+Ananya,Gupta,Ananya Gupta Household,propnest.lead91@example.com,9876510091,Walk-in,Open - Not Contacted,India,Investor,3BHK,17500000,P51900012345
+Diya,Gupta,Diya Gupta Household,propnest.lead92@example.com,9876510092,Channel Partner,Open - Not Contacted,India,End User,4BHK,26000000,PRM-KA-RERA-202501
+Saanvi,Gupta,Saanvi Gupta Household,propnest.lead93@example.com,9876510093,Web,Open - Not Contacted,India,Investor,1BHK,8500000,P02400009876
+Aadhya,Gupta,Aadhya Gupta Household,propnest.lead94@example.com,9876510094,Phone Inquiry,Open - Not Contacted,India,End User,2BHK,12500000,P51900012345
+Kavya,Gupta,Kavya Gupta Household,propnest.lead95@example.com,9876510095,Walk-in,Open - Not Contacted,India,Investor,3BHK,17500000,PRM-KA-RERA-202501
+Meera,Gupta,Meera Gupta Household,propnest.lead96@example.com,9876510096,Channel Partner,Open - Not Contacted,India,End User,4BHK,26000000,P02400009876
+Riya,Gupta,Riya Gupta Household,propnest.lead97@example.com,9876510097,Web,Open - Not Contacted,India,Investor,1BHK,8500000,P51900012345
+Neha,Gupta,Neha Gupta Household,propnest.lead98@example.com,4155520098,Phone Inquiry,Open - Not Contacted,United States,End User,2BHK,12500000,PRM-KA-RERA-202501
+Priya,Gupta,Priya Gupta Household,propnest.lead99@example.com,505530099,Walk-in,Open - Not Contacted,United Arab Emirates,Investor,3BHK,17500000,P02400009876
+Rohan,Gupta,Rohan Gupta Household,propnest.lead100@example.com,9876510100,Channel Partner,Open - Not Contacted,India,End User,4BHK,26000000,P51900012345

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PathAssistant xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <entityName>Opportunity</entityName>
+    <fieldName>StageName</fieldName>
+    <masterLabel>Direct Sale Path</masterLabel>
+    <pathAssistantSteps>
+        <fieldNames>Project__c</fieldNames>
+        <fieldNames>Preferred_Configuration__c</fieldNames>
+        <fieldNames>Budget__c</fieldNames>
+        <info>&lt;p&gt;Confirm the buyer&amp;apos;s preferred project, configuration, and budget. Schedule a site visit using the Book a Site Visit flow.&lt;/p&gt;</info>
+        <picklistValueName>Enquiry</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Project__c</fieldNames>
+        <fieldNames>Preferred_Configuration__c</fieldNames>
+        <fieldNames>Unit__c</fieldNames>
+        <info>&lt;p&gt;Review the Units Shown feedback from the Site Visit Coordinator and shortlist the preferred unit.&lt;/p&gt;</info>
+        <picklistValueName>Site Visit Done</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Unit__c</fieldNames>
+        <fieldNames>Discount_Percent__c</fieldNames>
+        <fieldNames>Discount_Approved__c</fieldNames>
+        <fieldNames>Final_Price__c</fieldNames>
+        <info>&lt;p&gt;Holding a unit blocks it for 7 days. Any discount above 5% requires approval before moving to Closed Won.&lt;/p&gt;</info>
+        <picklistValueName>Negotiation</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Unit__c</fieldNames>
+        <fieldNames>Booking_Date__c</fieldNames>
+        <fieldNames>Final_Price__c</fieldNames>
+        <fieldNames>Amount</fieldNames>
+        <info>&lt;p&gt;Enter Booking Date and confirm the synced Cost Sheet Quote. Moving to Booking marks the unit Booked and generates 4 payment milestones.&lt;/p&gt;</info>
+        <picklistValueName>Booking</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Booking_Date__c</fieldNames>
+        <fieldNames>Total_Paid__c</fieldNames>
+        <fieldNames>Balance_Due__c</fieldNames>
+        <info>&lt;p&gt;Verify Agreement milestone collection and buyer signatures prior to closing.&lt;/p&gt;</info>
+        <picklistValueName>Agreement Signed</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Final_Price__c</fieldNames>
+        <fieldNames>Total_Paid__c</fieldNames>
+        <fieldNames>Fully_Paid__c</fieldNames>
+        <info>&lt;p&gt;Deal closed won. Unit is marked Sold; track remaining construction and possession milestones.&lt;/p&gt;</info>
+        <picklistValueName>Closed Won</picklistValueName>
+    </pathAssistantSteps>
+    <recordTypeName>Direct_Sale</recordTypeName>
+</PathAssistant>

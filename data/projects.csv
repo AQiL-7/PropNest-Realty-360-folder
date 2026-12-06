@@ -1,0 +1,4 @@
+Name,RERA_Registration_Number__c,Country__c,State__c,Base_Rate_per_Sq_Ft__c,Floor_Rise_per_Sq_Ft__c,Launch_Date__c,Possession_Date__c,Status__c
+PropNest Skyline Mumbai,P51900012345,India,Maharashtra,14500,250,2025-01-15,2028-06-30,Under Construction
+PropNest Crest Bengaluru,PRM-KA-RERA-202501,India,Karnataka,10500,200,2025-03-01,2027-12-31,Launched
+PropNest Vista Hyderabad,P02400009876,India,Telangana,8500,150,2024-06-01,2026-10-15,Ready to Move

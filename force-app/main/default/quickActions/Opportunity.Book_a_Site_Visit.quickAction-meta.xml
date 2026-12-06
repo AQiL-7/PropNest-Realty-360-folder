@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QuickAction xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Launches the Book a Site Visit screen flow from an Opportunity record page.</description>
+    <flowDefinition>Flow_Book_Site_Visit</flowDefinition>
+    <label>Book a Site Visit</label>
+    <optionsCreateFeedItem>false</optionsCreateFeedItem>
+    <type>Flow</type>
+</QuickAction>
